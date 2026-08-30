@@ -46,7 +46,7 @@ const html = `<!doctype html>
   <main>
     <section class="hero">
       <div><div class="eyebrow">${esc(config.label)}</div><h1>${esc(config.headline)}</h1><p class="intro">${esc(config.intro)}</p>
-        <div class="hero-actions"><a class="pill primary" href="#menu">View menu</a><a class="pill" href="#contact">Call</a><a class="pill" href="#visit">Directions</a></div>
+        <div class="hero-actions"><a class="pill primary" href="#menu">View menu</a><a class="pill" href="#contact">Contact details</a><a class="pill" href="#visit">Directions</a></div>
       </div>
       <div class="visual" role="img" aria-label="Decorative concept artwork for ${esc(config.name)}"><span class="monogram">${esc(config.monogram)}</span><div class="ribbon">Independent website concept · Mobile first</div></div>
     </section>
