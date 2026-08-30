@@ -1,0 +1,17 @@
+{
+  "name": "Renzo Galway",
+  "monogram": "R",
+  "label": "Italian-style coffee shop · Gallery café",
+  "headline": "Coffee, lunch and local art on Eyre Street.",
+  "intro": "A calm gallery-inspired concept for Renzo, organising breakfast, lunch and its local-art story into one polished mobile experience.",
+  "address": "32 Eyre Street, Galway, Ireland",
+  "sectionHeadline": "A café menu with a creative side.",
+  "sectionCopy": "These categories reflect Renzo’s official website. Exact menu items, prices, allergens, exhibitions and opening hours must be reviewed with the owner before production launch.",
+  "visitCopy": "The concept gives the Eyre Street location, café offer and art-gallery identity a clear hierarchy for visitors to Galway City.",
+  "offerings": [
+    {"title": "Breakfast", "text": "A concise showcase for bowls, pancakes, croissants, bagels, panini and egg dishes."},
+    {"title": "Lunch", "text": "An organised route through panini, wraps, soup, salad and Italian-inspired pizza choices."},
+    {"title": "Art & books", "text": "A dedicated story for local exhibitions and the café’s collection supplied by Charlie Byrne’s Bookshop."}
+  ],
+  "theme": {"ink": "#21211e", "paper": "#f3f0e7", "accent": "#b9653e", "soft": "#d9d0bd", "deep": "#36413e"}
+}
